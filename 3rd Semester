@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Banking & Insurance 12th</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f4f6f9;
+}
+
+header {
+    background: #0d47a1;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.semester {
+    text-align: center;
+    margin: 20px 0;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.course {
+    background: white;
+    border-radius: 12px;
+    padding: 15px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+.course h3 {
+    text-align: center;
+    color: #0d47a1;
+}
+
+.link-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.link-btn {
+    padding: 10px;
+    text-align: center;
+    background: #e3f2fd;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 14px;
+}
+
+.link-btn:hover {
+    background: #0d47a1;
+    color: white;
+}
+
+.full-width {
+    margin-top: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #0d47a1;
+    color: white;
+}
+
+/* Credit Box */
+.credit-box {
+    margin: 15px;
+    padding: 12px;
+    text-align: center;
+    background: #ffffff;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.credit-box:hover {
+    background: #0d47a1;
+    color: white;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>Banking & Insurance 12th</h1>
+</header>
+
+<div class="semester">3rd Semester</div>
+
+<div class="container">
+
+<!-- Course 1 -->
+<div class="course">
+<h3>Finance 201</h3>
+<div class="link-grid">
+<div class="link-btn" onclick="openLink('SYLLABUS_LINK_1')">Syllabus</div>
+<div class="link-btn" onclick="openLink('QUESTION_LINK_1')">Question</div>
+
+<div class="link-btn" onclick="openLink('NOTE_LINK_1')">Note</div>
+<div class="link-btn" onclick="openLink('SLIDES_LINK_1')">Slides</div>
+
+<div class="link-btn" onclick="openLink('BOOK_LINK_1')">Books</div>
+<div class="link-btn" onclick="openLink('CT_LINK_1')">CT Questions</div>
+</div>
+<div class="link-btn full-width" onclick="openLink('ANALYSIS_LINK_1')">Question Analysis</div>
+</div>
+
+<!-- Course 2 -->
+<div class="course">
+<h3>HRM 202</h3>
+<div class="link-grid">
+<div class="link-btn" onclick="openLink('SYLLABUS_LINK_2')">Syllabus</div>
+<div class="link-btn" onclick="openLink('QUESTION_LINK_2')">Question</div>
+
+<div class="link-btn" onclick="openLink('NOTE_LINK_2')">Note</div>
+<div class="link-btn" onclick="openLink('SLIDES_LINK_2')">Slides</div>
+
+<div class="link-btn" onclick="openLink('BOOK_LINK_2')">Books</div>
+<div class="link-btn" onclick="openLink('CT_LINK_2')">CT Questions</div>
+</div>
+<div class="link-btn full-width" onclick="openLink('ANALYSIS_LINK_2')">Question Analysis</div>
+</div>
+
+<!-- Course 3 -->
+<div class="course">
+<h3>Banking 203</h3>
+<div class="link-grid">
+<div class="link-btn" onclick="openLink('SYLLABUS_LINK_3')">Syllabus</div>
+<div class="link-btn" onclick="openLink('QUESTION_LINK_3')">Question</div>
+
+<div class="link-btn" onclick="openLink('NOTE_LINK_3')">Note</div>
+<div class="link-btn" onclick="openLink('SLIDES_LINK_3')">Slides</div>
+
+<div class="link-btn" onclick="openLink('BOOK_LINK_3')">Books</div>
+<div class="link-btn" onclick="openLink('CT_LINK_3')">CT Questions</div>
+</div>
+<div class="link-btn full-width" onclick="openLink('ANALYSIS_LINK_3')">Question Analysis</div>
+</div>
+
+<!-- Course 4 -->
+<div class="course">
+<h3>Macroeconomics 204</h3>
+<div class="link-grid">
+<div class="link-btn" onclick="openLink('SYLLABUS_LINK_4')">Syllabus</div>
+<div class="link-btn" onclick="openLink('QUESTION_LINK_4')">Question</div>
+
+<div class="link-btn" onclick="openLink('NOTE_LINK_4')">Note</div>
+<div class="link-btn" onclick="openLink('SLIDES_LINK_4')">Slides</div>
+
+<div class="link-btn" onclick="openLink('BOOK_LINK_4')">Books</div>
+<div class="link-btn" onclick="openLink('CT_LINK_4')">CT Questions</div>
+</div>
+<div class="link-btn full-width" onclick="openLink('ANALYSIS_LINK_4')">Question Analysis</div>
+</div>
+
+<!-- Course 5 -->
+<div class="course">
+<h3>Taxation 205</h3>
+<div class="link-grid">
+<div class="link-btn" onclick="openLink('SYLLABUS_LINK_5')">Syllabus</div>
+<div class="link-btn" onclick="openLink('QUESTION_LINK_5')">Question</div>
+
+<div class="link-btn" onclick="openLink('NOTE_LINK_5')">Note</div>
+<div class="link-btn" onclick="openLink('SLIDES_LINK_5')">Slides</div>
+
+<div class="link-btn" onclick="openLink('BOOK_LINK_5')">Books</div>
+<div class="link-btn" onclick="openLink('CT_LINK_5')">CT Questions</div>
+</div>
+<div class="link-btn full-width" onclick="openLink('ANALYSIS_LINK_5')">Question Analysis</div>
+</div>
+
+</div>
+
+
+<!-- Credit Box -->
+<div class="credit-box" onclick="openLink('https://www.facebook.com/share/1Bq2M594rj/')">
+    Prepared by "Lamim Khan"
+</div>
+
+<script>
+function openLink(url) {
+    if(url.includes("LINK") || url.includes("your link")){
+        alert("Link not added yet!");
+    } else {
+        window.open(url, "_blank");
+    }
+}
+</script>
+
+</body>
+</html>
